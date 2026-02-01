@@ -1,0 +1,45 @@
+body{
+    background: linear-gradient(135deg, #ff758c, #ff7eb3);
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Times New Roman', Times, serif;
+}
+.container{
+    text-align: center;
+    background: pink;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+h1{
+    color: #ff4d6d;
+}
+h2{
+    color: #ff4d6d;
+}
+h3{
+    color: #ff4d6d;
+}
+p{
+    font-size: 18px;
+}
+.button{
+    margin-top: 20px;
+}
+button{
+    padding: 12px 25px;
+    font-size: 16px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+#yesBtn{
+    background-color: #ff4d6d;
+    color: white;
+}
+#noBtn{
+    background-color: white;
+    position: relative; /*needed for moving*/
+}
